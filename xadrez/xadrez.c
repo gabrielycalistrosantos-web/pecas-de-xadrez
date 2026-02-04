@@ -3,7 +3,7 @@
 // Torre - recursivo
 void torre(int casas) {
 
-    // quando acabar as casas para, isso evita loop infinito
+    // quando acabar as casas para
     if (casas <= 0) {
         return;
     }
@@ -103,3 +103,4 @@ int main() {
 
     return 0;
 }
+
